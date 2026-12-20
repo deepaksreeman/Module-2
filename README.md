@@ -38,6 +38,10 @@ print(binary_value)
 0b10000
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 2. Modulo Calculator
@@ -75,6 +79,10 @@ Output:
 2
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 3. Lambda Addition
@@ -109,6 +117,10 @@ Input:
 Output:
 10
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
 
 ---
 
@@ -155,6 +167,10 @@ Output:
 1 4 6 4 1
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 5. Palindrome Number Check
@@ -196,3 +212,7 @@ Input:
 Output:
 Palindrome
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
